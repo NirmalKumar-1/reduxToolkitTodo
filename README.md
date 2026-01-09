@@ -20,3 +20,6 @@ https://nirmalkumar-1.github.io/reduxToolkitTodo/
 	•	Centralized state management using Redux Toolkit
 	•	Clean and simple UI
 	•	Beginner-friendly project structure
+
+https://github.com/user-attachments/assets/9094567e-9f82-450a-9fd9-e74af21f96fd
+
